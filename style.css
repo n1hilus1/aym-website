@@ -1,0 +1,67 @@
+/* AYM Studios website. Colors come from the brand guide. */
+
+@font-face { font-family: Montserrat; src: url(fonts/montserrat.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/inter-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/inter-semibold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  --black: #0c0a0f;      /* Void Black */
+  --panel: #17131c;
+  --white: #f2edf3;      /* Bone White */
+  --lavender: #b9a9c4;
+  --crimson: #d6233c;
+  --crimson-text: #ff5a72; /* a lighter crimson that's easy to read on black */
+}
+
+* { box-sizing: border-box; margin: 0; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--black); color: var(--white); color-scheme: dark; font: 18px/1.6 Inter, system-ui, sans-serif; overflow-x: hidden; }
+p { text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+h2 { font: 800 clamp(1.75rem, 1.2rem + 2.4vw, 2.625rem)/1.15 Montserrat, system-ui, sans-serif; text-wrap: balance; }
+a { color: var(--crimson-text); }
+a:focus-visible { outline: 3px solid var(--crimson-text); outline-offset: 4px; }
+
+/* Top */
+header {
+  display: grid; place-items: center;
+  min-height: clamp(300px, 42vw, 520px); padding: 32px 24px 56px;
+  background:
+    radial-gradient(58% 40% at 36% 88%, rgb(214 35 60 / .40), transparent 72%),
+    radial-gradient(58% 42% at 64% 88%, rgb(123 47 166 / .48), transparent 72%);
+  -webkit-mask-image: linear-gradient(#000 78%, transparent);
+  mask-image: linear-gradient(#000 78%, transparent);
+}
+header img { width: min(560px, 82vw); transform: translateX(5%); } /* the file has empty space on its right side */
+
+/* Intro */
+.intro { text-align: center; padding: clamp(24px, 4vw, 56px) 24px clamp(64px, 7vw, 88px); }
+.intro p { max-width: 42rem; margin: 18px auto 0; font-size: 1.125rem; }
+.button {
+  display: inline-block; margin-top: 30px; padding: 14px 28px; border-radius: 6px;
+  background: var(--crimson); color: #fff; font-weight: 600; text-decoration: none;
+}
+.button:hover { background: #e8374f; }
+
+/* The game */
+.game { background: var(--panel); padding: clamp(48px, 6vw, 80px) 24px; }
+.wide { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(28px, 4.5vw, 56px); align-items: center; max-width: 1120px; margin: 0 auto; }
+.wide img { width: 100%; border-radius: 8px; }
+.wide p + p { margin-top: 14px; }
+.label { color: var(--lavender); font-weight: 600; margin-bottom: 8px; }
+.wide h2 { margin-bottom: 16px; }
+
+/* Contact */
+.contact { text-align: center; padding: clamp(64px, 7vw, 88px) 24px; }
+.contact p { margin: 10px 0 4px; }
+.contact a { display: inline-block; padding: 8px; font-size: 1.125rem; }
+
+/* Bottom */
+footer { border-top: 1px solid #2a2331; padding: 44px 24px 52px; text-align: center; color: var(--lavender); font-size: 1rem; }
+footer img { width: 240px; margin: 0 auto 12px; transform: translateX(5%); }
+
+/* Phones: stack the picture on top of the words */
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .wide { grid-template-columns: 1fr; }
+}
