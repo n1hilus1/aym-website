@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games | AYM Studios</title>
+<meta name="description" content="The games AYM Studios is working on, starting with Extinction Park.">
+<meta name="theme-color" content="#0c0a0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Games | AYM Studios">
+<meta property="og:description" content="The games AYM Studios is working on, starting with Extinction Park.">
+<meta property="og:url" content="https://www.aym-studios.com/games.html">
+<meta property="og:image" content="https://www.aym-studios.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.aym-studios.com/games.html">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="icon" href="images/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENU: the same on every page -->
+<div class="bar">
+  <a class="home" href="index.html"><img src="images/aym-studios-logo.svg" alt="AYM Studios home" width="260" height="83"></a>
+  <button class="burger" popovertarget="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+<nav id="menu" popover aria-label="Main menu">
+  <button class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="games.html" aria-current="page">Games</a>
+      <ul>
+        <li><a href="extinction-park.html">Extinction Park</a></li>
+        <li><a href="games.html#untitled-project">Untitled Project</a></li>
+      </ul>
+    </li>
+    <li><a href="socials.html">Socials</a></li>
+    <li><a href="https://discord.gg/PUVxvMj99A">Join our Discord</a></li>
+    <li><a href="inquiries.html">Inquiries</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section class="title">
+    <h1>Games</h1>
+  </section>
+
+  <section class="game">
+    <div class="wide">
+      <img src="images/extinction-park.jpg" alt="A low-poly T. rex at the edge of a forest" width="1240" height="800">
+      <div>
+        <h2>Extinction Park</h2>
+        <p>Build and maintain your own park of prehistoric animals.</p>
+        <p><strong>Alpha coming to PC spring 2027.</strong></p>
+        <p class="actions"><a class="button" href="extinction-park.html">About the game</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="next" id="untitled-project">
+    <h2>Untitled Project</h2>
+    <p>Our next game is still an idea. We'll share more when there's something to show.</p>
+  </section>
+
+</main>
+
+<footer>
+  <img src="images/aym-studios-logo.svg" alt="" width="260" height="83">
+  <p>© 2027 AYM Studios. All rights reserved.</p>
+</footer>
+
+<script>
+  // Close the menu after a link in it is pressed
+  for (const a of document.querySelectorAll('#menu a')) a.addEventListener('click', () => document.getElementById('menu').hidePopover());
+</script>
+</body>
+</html>

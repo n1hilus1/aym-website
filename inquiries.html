@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inquiries | AYM Studios</title>
+<meta name="description" content="Business, press and partnership inquiries for AYM Studios.">
+<meta name="theme-color" content="#0c0a0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inquiries | AYM Studios">
+<meta property="og:description" content="Business, press and partnership inquiries for AYM Studios.">
+<meta property="og:url" content="https://www.aym-studios.com/inquiries.html">
+<meta property="og:image" content="https://www.aym-studios.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.aym-studios.com/inquiries.html">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="icon" href="images/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENU: the same on every page -->
+<div class="bar">
+  <a class="home" href="index.html"><img src="images/aym-studios-logo.svg" alt="AYM Studios home" width="260" height="83"></a>
+  <button class="burger" popovertarget="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+<nav id="menu" popover aria-label="Main menu">
+  <button class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="games.html">Games</a>
+      <ul>
+        <li><a href="extinction-park.html">Extinction Park</a></li>
+        <li><a href="games.html#untitled-project">Untitled Project</a></li>
+      </ul>
+    </li>
+    <li><a href="socials.html">Socials</a></li>
+    <li><a href="https://discord.gg/PUVxvMj99A">Join our Discord</a></li>
+    <li><a href="inquiries.html" aria-current="page">Inquiries</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section class="title">
+    <h1>Inquiries</h1>
+    <p>For anything business, email <a href="mailto:contact@aym-studios.com">contact@aym-studios.com</a>. Tell us who you are, what you have in mind and the best way to reach you.</p>
+  </section>
+
+  <ul class="rows">
+    <li><a href="mailto:contact@aym-studios.com?subject=Work%20with%20us"><h2>Work with us</h2><p>Artists, animators, programmers, writers and sound designers: send a link to your work.</p><b>Email us</b></a></li>
+    <li><a href="mailto:contact@aym-studios.com?subject=Publishing%20and%20production"><h2>Publishers and producers</h2><p>Publishing, funding or production, for Extinction Park or what comes next.</p><b>Email us</b></a></li>
+    <li><a href="mailto:contact@aym-studios.com?subject=Buying%20and%20licensing"><h2>Buying and licensing</h2><p>Extinction Park isn't on sale yet. Write to us about distribution, licensing or rights.</p><b>Email us</b></a></li>
+    <li><a href="mailto:contact@aym-studios.com?subject=Press%20and%20creators"><h2>Press and creators</h2><p>Interviews, screenshots and coverage.</p><b>Email us</b></a></li>
+  </ul>
+
+</main>
+
+<footer>
+  <img src="images/aym-studios-logo.svg" alt="" width="260" height="83">
+  <p>© 2027 AYM Studios. All rights reserved.</p>
+</footer>
+
+<script>
+  // Close the menu after a link in it is pressed
+  for (const a of document.querySelectorAll('#menu a')) a.addEventListener('click', () => document.getElementById('menu').hidePopover());
+</script>
+</body>
+</html>

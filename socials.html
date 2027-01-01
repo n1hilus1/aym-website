@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Socials | AYM Studios</title>
+<meta name="description" content="Where to find AYM Studios online.">
+<meta name="theme-color" content="#0c0a0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Socials | AYM Studios">
+<meta property="og:description" content="Where to find AYM Studios online.">
+<meta property="og:url" content="https://www.aym-studios.com/socials.html">
+<meta property="og:image" content="https://www.aym-studios.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.aym-studios.com/socials.html">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="icon" href="images/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MENU: the same on every page -->
+<div class="bar">
+  <a class="home" href="index.html"><img src="images/aym-studios-logo.svg" alt="AYM Studios home" width="260" height="83"></a>
+  <button class="burger" popovertarget="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+<nav id="menu" popover aria-label="Main menu">
+  <button class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="games.html">Games</a>
+      <ul>
+        <li><a href="extinction-park.html">Extinction Park</a></li>
+        <li><a href="games.html#untitled-project">Untitled Project</a></li>
+      </ul>
+    </li>
+    <li><a href="socials.html" aria-current="page">Socials</a></li>
+    <li><a href="https://discord.gg/PUVxvMj99A">Join our Discord</a></li>
+    <li><a href="inquiries.html">Inquiries</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section class="title">
+    <h1>Socials</h1>
+    <p>Follow along while we make our first game.</p>
+  </section>
+
+  <ul class="rows">
+    <li><a href="https://www.instagram.com/aymstudios_"><h2>Instagram</h2><p>Clips and updates from the studio</p><b>@aymstudios_</b></a></li>
+    <li><div><h2>YouTube</h2><p>Trailers and dev videos</p><b class="soon">Coming soon</b></div></li>
+    <li><div><h2>Twitch</h2><p>Live streams</p><b class="soon">Coming soon</b></div></li>
+    <li><div><h2>Reddit</h2><p>Posts and questions</p><b class="soon">Coming soon</b></div></li>
+  </ul>
+
+</main>
+
+<footer>
+  <img src="images/aym-studios-logo.svg" alt="" width="260" height="83">
+  <p>© 2027 AYM Studios. All rights reserved.</p>
+</footer>
+
+<script>
+  // Close the menu after a link in it is pressed
+  for (const a of document.querySelectorAll('#menu a')) a.addEventListener('click', () => document.getElementById('menu').hidePopover());
+</script>
+</body>
+</html>

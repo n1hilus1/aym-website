@@ -4,20 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AYM Studios</title>
-<meta name="description" content="AYM Studios is a small independent game studio. We're making Extinction Park, a game about running your own dinosaur zoo.">
+<meta name="description" content="AYM Studios is an independent game studio. We're making Extinction Park, a game about building and running a park of prehistoric animals.">
 <meta name="theme-color" content="#0c0a0f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AYM Studios">
-<meta property="og:description" content="A small independent game studio. First up: Extinction Park.">
+<meta property="og:description" content="AYM Studios is an independent game studio. We're making Extinction Park, a game about building and running a park of prehistoric animals.">
 <meta property="og:url" content="https://www.aym-studios.com/">
 <meta property="og:image" content="https://www.aym-studios.com/images/share.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.aym-studios.com/">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
 <link rel="icon" href="images/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="front">
+
+<!-- MENU: the same on every page -->
+<div class="bar">
+  <a class="home" href="index.html"><img src="images/aym-studios-logo.svg" alt="AYM Studios home" width="260" height="83"></a>
+  <button class="burger" popovertarget="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+<nav id="menu" popover aria-label="Main menu">
+  <button class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
+  <ul>
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="games.html">Games</a>
+      <ul>
+        <li><a href="extinction-park.html">Extinction Park</a></li>
+        <li><a href="games.html#untitled-project">Untitled Project</a></li>
+      </ul>
+    </li>
+    <li><a href="socials.html">Socials</a></li>
+    <li><a href="https://discord.gg/PUVxvMj99A">Join our Discord</a></li>
+    <li><a href="inquiries.html">Inquiries</a></li>
+  </ul>
+</nav>
 
 <!-- TOP: the logo -->
 <header>
@@ -29,8 +51,7 @@
   <!-- INTRO -->
   <section class="intro">
     <h2>We make games.</h2>
-    <p>AYM Studios is a small independent studio, and we're building our first one right now.</p>
-    <a class="button" href="https://www.instagram.com/aymstudios_">Follow on Instagram</a>
+    <p>AYM Studios is an independent studio started by a small group of friends with big ideas, and we're building our first game right now.</p>
   </section>
 
   <!-- THE GAME -->
@@ -40,8 +61,10 @@
       <div>
         <p class="label">What we're working on</p>
         <h2>Extinction Park</h2>
-        <p>Build and run your own dinosaur zoo. Design the habitats, raise the animals and keep the guests happy.</p>
-        <p>Coming to PC.</p>
+        <p>Build and maintain your own park of prehistoric animals. Design the habitats, raise the animals and keep them healthy and happy, all while growing a business that guests want to come back to.</p>
+        <p><strong>Alpha coming to PC spring 2027.</strong></p>
+        <p class="actions"><a class="button" href="mailto:contact@aym-studios.com?subject=Alpha%20playtester%20application&amp;body=Name%20or%20nickname%3A%0D%0A%0D%0AAre%20you%2013%20or%20older%3F%0D%0A%0D%0AYour%20PC%20%28graphics%20card%2C%20memory%2C%20Windows%20version%29%2C%20if%20you%20know%20it%3A%0D%0A%0D%0APark%20or%20management%20games%20you%27ve%20played%3A%0D%0A%0D%0AHow%20many%20hours%20could%20you%20play%20in%20a%20week%3F%0D%0A%0D%0AAnything%20else%20we%20should%20know%3A%0D%0A">Apply to playtest the alpha</a> <a href="extinction-park.html">About the game</a></p>
+        <p class="small">This opens an email to contact@aym-studios.com with a few questions to fill in.</p>
       </div>
     </div>
   </section>
@@ -50,9 +73,10 @@
 
   <!-- CONTACT -->
   <section class="contact">
-    <h2>Say hi</h2>
-    <p>Questions, press, or just want to talk games?</p>
-    <a href="https://www.instagram.com/aymstudios_">Message us on Instagram</a>
+    <h2>Contact us</h2>
+    <p>Questions, feedback, or just want to talk games?</p>
+    <a href="mailto:contact@aym-studios.com">contact@aym-studios.com</a>
+    <p class="small">For business, press or working with us, see <a href="inquiries.html">Inquiries</a>.</p>
   </section>
 
 </main>
@@ -62,5 +86,9 @@
   <p>© 2027 AYM Studios. All rights reserved.</p>
 </footer>
 
+<script>
+  // Close the menu after a link in it is pressed
+  for (const a of document.querySelectorAll('#menu a')) a.addEventListener('click', () => document.getElementById('menu').hidePopover());
+</script>
 </body>
 </html>
